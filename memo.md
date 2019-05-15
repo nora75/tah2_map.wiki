@@ -41,7 +41,7 @@ API？知るか。Flutterで作るのじゃ。マルチプラットフォーム�
 
 言語、フレームワーク:dart、flutter、JSは多分無くて大丈夫  
 コード共有:github,gitlab等リポジトリ使用のgitで共有  
-ソースコードはUTF-8、LF、インデントはスペース2個  
+ソースコードはUTF-8、LF、インデントはスペース4個  
 コードはdartfmt,linterを使用する事  
 また、コードの書き方は、ガイドラインに基本的に従うものとするが、こだわりとらわれすぎないように  
 開発環境:各位好きなエディタ、AndroidStudio、Dart SDK、Flutter、git  
