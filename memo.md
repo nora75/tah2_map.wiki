@@ -2,7 +2,8 @@
 
 # APIキー
 
-AIzaSyCKAtSI_iZzu0OfmTpeMShvlWphIrLwb1M
+1. AIzaSyCKAtSI_iZzu0OfmTpeMShvlWphIrLwb1M
+1. AIzaSyDf6C61zxBgDYnhNOwNTblvz7PY_z6eV9A
 
 # 決定事項
 
